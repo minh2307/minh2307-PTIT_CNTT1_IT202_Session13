@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <body>
+    <outline text="TRIGGER - MySQL">
+      <outline text="Khái niệm">
+        <outline text="SQL tự động chạy"/>
+        <outline text="Kích hoạt bởi">
+          <outline text="INSERT"/>
+          <outline text="UPDATE"/>
+          <outline text="DELETE"/>
+        </outline>
+      </outline>
+      <outline text="Đặc điểm">
+        <outline text="Tự động hóa"/>
+        <outline text="Thời điểm">
+          <outline text="BEFORE"/>
+          <outline text="AFTER"/>
+        </outline>
+        <outline text="Phạm vi">
+          <outline text="FOR EACH ROW"/>
+        </outline>
+        <outline text="Dữ liệu">
+          <outline text="OLD"/>
+          <outline text="NEW"/>
+        </outline>
+      </outline>
+      <outline text="Cú pháp">
+        <outline text="CREATE TRIGGER"/>
+        <outline text="BEFORE / AFTER"/>
+        <outline text="INSERT / UPDATE / DELETE"/>
+        <outline text="ON table"/>
+        <outline text="FOR EACH ROW"/>
+      </outline>
+      <outline text="Ứng dụng">
+        <outline text="Ngân hàng"/>
+        <outline text="Thương mại điện tử"/>
+        <outline text="Logistics"/>
+        <outline text="Y tế, Giáo dục, HRM"/>
+      </outline>
+      <outline text="Ưu điểm">
+        <outline text="Toàn vẹn dữ liệu"/>
+        <outline text="Tự động hóa"/>
+        <outline text="Audit"/>
+        <outline text="Logic phức tạp"/>
+        <outline text="Tính nhất quán"/>
+      </outline>
+      <outline text="Nhược điểm">
+        <outline text="Khó debug"/>
+        <outline text="Giảm hiệu năng"/>
+        <outline text="Phụ thuộc DBMS"/>
+        <outline text="Khó kiểm soát"/>
+        <outline text="Rủi ro bảo mật"/>
+      </outline>
+      <outline text="Best Practices">
+        <outline text="Đặt tên rõ ràng"/>
+        <outline text="1 trigger = 1 việc"/>
+        <outline text="Tránh vòng lặp"/>
+        <outline text="DROP IF EXISTS"/>
+        <outline text="Ghi log lỗi"/>
+      </outline>
+      <outline text="Khi dùng">
+        <outline text="Nên">
+          <outline text="Ràng buộc phức tạp"/>
+          <outline text="Ghi log"/>
+          <outline text="Đồng bộ"/>
+        </outline>
+        <outline text="Không nên">
+          <outline text="Logic ở app"/>
+          <outline text="Cần hiệu năng cao"/>
+          <outline text="Hệ thống phức tạp"/>
+        </outline>
+      </outline>
+    </outline>
+  </body>
+</opml>
